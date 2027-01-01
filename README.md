@@ -1,4 +1,4 @@
-# Astro Watch 2 support
+# Armillary Clock support
 
 - [Support](https://aosanori.github.io/astro-watch-support/)
 - [Privacy policy](https://aosanori.github.io/astro-watch-support/privacy.html)
